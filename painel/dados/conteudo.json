@@ -1,0 +1,152 @@
+{
+  "versao": 1,
+  "marca": {
+    "nome": "Vitafit",
+    "slogan": "Nutrição e bem-estar",
+    "logo": ""
+  },
+  "contato": {
+    "atendente": "Sandra",
+    "whatsapp": "5527988833374",
+    "mensagem": "Olá! Vi o site da Vitafit e quero fazer um pedido.",
+    "instagram": "",
+    "cidade": "",
+    "endereco": "",
+    "horario": ""
+  },
+  "site": {
+    "url": "https://vitafit-3pg.pages.dev",
+    "descricao": "Shakes, Hype Drink e Detox 5 Dias da Vitafit. Escolha no cardápio e peça pelo WhatsApp."
+  },
+  "inicio": {
+    "titulo": "Cuide de você.",
+    "texto": "Shakes, bebidas funcionais e o Detox 5 Dias da Vitafit, para deixar a sua rotina mais leve e com mais energia. Escolha no cardápio e faça seu pedido pelo WhatsApp.",
+    "botao": "Pedir pelo WhatsApp",
+    "legenda": "A qualidade que você sente em cada copo.",
+    "fundoAnimado": true
+  },
+  "cardapio": {
+    "layout": "lista"
+  },
+  "promocao": {
+    "ativa": true,
+    "titulo": "Kit Detox 5 Dias",
+    "texto": "5 garrafas de 500 ml, uma para cada dia da sua semana.",
+    "preco": "R$ 50",
+    "validade": "",
+    "botao": "Quero o kit",
+    "mensagem": "Olá! Quero o Kit Detox 5 Dias por R$ 50."
+  },
+  "produtos": [
+    {
+      "id": "shake-vitafit",
+      "visivel": true,
+      "nome": "Shake Vitafit",
+      "selo": "Nutrição completa",
+      "descricao": "Proteína de alta qualidade, vitaminas, minerais e fibras em um copo com sabor de sobremesa. Sabor, saúde e energia no seu dia a dia.",
+      "cor": "creme",
+      "imagens": [
+        "imagens/shake-vitafit.jpg"
+      ],
+      "opcoes": [],
+      "sabores": [
+        "Chocolate",
+        "Morango",
+        "Baunilha",
+        "Coco",
+        "Frapê de abacaxi",
+        "Cookies",
+        "Doce de leite",
+        "Pistache",
+        "Torta de limão",
+        "Banana caramelizada"
+      ],
+      "beneficios": [
+        "Proteína de alta qualidade",
+        "Vitaminas A, C, D, E e do complexo B",
+        "Mais saciedade",
+        "Fibras para o intestino",
+        "Cálcio e vitamina D para os ossos",
+        "Energia e disposição"
+      ],
+      "mensagem": "Olá! Quero pedir um Shake Vitafit. Qual sabor tem hoje?"
+    },
+    {
+      "id": "hype-drink",
+      "visivel": true,
+      "nome": "Hype Drink",
+      "selo": "",
+      "descricao": "Bebida energética gelada, preparada com Liftoff, Herbal Concentrate (chá verde), N.R.G. (chá preto e guaraná) e CR7 Drive (eletrólitos e vitaminas B1 e B12).",
+      "cor": "limao",
+      "imagens": [
+        "imagens/hype-drink.jpg"
+      ],
+      "opcoes": [],
+      "sabores": [],
+      "beneficios": [
+        "Mais energia",
+        "Mais disposição",
+        "Melhor performance",
+        "Recuperação eficiente"
+      ],
+      "mensagem": "Olá! Quero pedir um Hype Drink."
+    },
+    {
+      "id": "detox-5-dias",
+      "visivel": true,
+      "nome": "Detox 5 Dias",
+      "selo": "Kit com 5 garrafas",
+      "descricao": "Transforme sua rotina em 5 dias: uma garrafa de 500 ml por dia para se sentir mais leve e com mais disposição.",
+      "cor": "ambar",
+      "imagens": [
+        "imagens/detox-5-dias.jpg",
+        "imagens/reset-garrafa.jpg",
+        "imagens/reset-5-dias.jpg"
+      ],
+      "opcoes": [
+        {
+          "nome": "Tradicional, sem sabor",
+          "preco": "R$ 50,00"
+        },
+        {
+          "nome": "Turbo, sabor manga ou uva",
+          "preco": "R$ 70,00"
+        }
+      ],
+      "sabores": [],
+      "beneficios": [
+        "Mais energia e disposição",
+        "Ajuda na retenção de líquido",
+        "Ativa o metabolismo",
+        "Ajuda a regular o intestino",
+        "Sensação de leveza e bem-estar",
+        "Ação antioxidante"
+      ],
+      "mensagem": "Olá! Quero pedir o Detox 5 Dias."
+    }
+  ],
+  "passos": [
+    {
+      "titulo": "Escolha no cardápio",
+      "texto": "Veja os produtos, sabores e preços aqui no site."
+    },
+    {
+      "titulo": "Toque em pedir",
+      "texto": "O WhatsApp abre com a mensagem pronta. É só enviar."
+    },
+    {
+      "titulo": "Combine a entrega",
+      "texto": "A Sandra responde e combina com você a entrega ou a retirada."
+    }
+  ],
+  "sobre": {
+    "ativa": true,
+    "titulo": "Sobre a Vitafit",
+    "texto": "A Vitafit existe para ajudar você a cuidar da saúde no dia a dia, com bebidas gostosas e fáceis de encaixar na rotina.\n\nCada shake, Hype Drink e garrafa de detox é preparado com atenção. Ficou em dúvida sobre qual escolher? Chame no WhatsApp e a gente ajuda.",
+    "foto": ""
+  },
+  "rodape": {
+    "frase": "Sua saúde em primeiro lugar!",
+    "aviso": "As informações deste site têm caráter informativo e não substituem a orientação de um médico ou nutricionista. Os produtos não são medicamentos. Em caso de gestação, amamentação, uso de medicamentos ou condições de saúde específicas, consulte um profissional antes de consumir."
+  }
+}

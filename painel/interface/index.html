@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Painel Vitafit</title>
+<link rel="icon" href="/site/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/painel/painel.css">
+<script type="module" src="/painel/painel.js"></script>
+</head>
+<body>
+<header class="barra">
+  <div class="barra-marca">
+    <strong>Painel Vitafit</strong>
+    <span id="estado" class="estado" aria-live="polite">Carregando…</span>
+    <button id="btn-descartar" class="link-acao" type="button" hidden>Descartar alterações</button>
+  </div>
+  <div class="barra-acoes">
+    <button id="btn-salvar" class="btn" type="button" disabled title="Atalho: Ctrl + S">Salvar</button>
+    <button id="btn-publicar" class="btn btn-principal" type="button">Publicar no site</button>
+    <button id="btn-fechar" class="btn btn-discreto" type="button">Fechar painel</button>
+  </div>
+</header>
+
+<div class="corpo">
+  <nav class="menu" id="menu" aria-label="Partes do site"></nav>
+
+  <main class="editor" id="editor" tabindex="-1"></main>
+
+  <section class="previa" aria-label="Prévia do site">
+    <div class="previa-barra">
+      <span>Prévia <small>(ainda não publicada)</small></span>
+      <div class="alternar" role="group" aria-label="Tamanho da prévia">
+        <button type="button" data-tela="celular" aria-pressed="true">Celular</button>
+        <button type="button" data-tela="computador" aria-pressed="false">Computador</button>
+      </div>
+    </div>
+    <div class="previa-moldura celular" id="moldura">
+      <iframe id="previa" title="Prévia do site" src="/site/previa.html"></iframe>
+    </div>
+  </section>
+</div>
+
+<dialog id="dlg-publicar" class="dialogo" aria-labelledby="pub-titulo">
+  <h2 id="pub-titulo">Publicando o site</h2>
+  <p id="pub-status" class="pub-status"></p>
+  <details id="pub-detalhes">
+    <summary>Ver detalhes técnicos</summary>
+    <pre id="pub-log" class="log"></pre>
+  </details>
+  <div class="dialogo-acoes">
+    <button id="pub-fechar" class="btn" type="button">Fechar</button>
+  </div>
+</dialog>
+
+<div id="avisos" class="avisos" role="status" aria-live="polite"></div>
+</body>
+</html>

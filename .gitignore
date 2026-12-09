@@ -1,0 +1,20 @@
+# Credenciais e dados locais: nunca versionar
+painel/config.local.json
+painel/dados/.sessao.json
+painel/dados/versoes/
+painel/dados/lixeira/
+logs_de_acesso.txt
+
+# Atalho do Windows (explicado no README, mantido fora do repositório)
+*.bat
+
+# Pacote de entrega para a cliente (contém token e senha)
+entrega/
+
+# Arquivos originais recebidos (cópias tratadas ficam em site/imagens)
+WhatsApp Image*
+
+# Ferramentas
+node/
+node_modules/
+.wrangler/

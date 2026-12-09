@@ -1,0 +1,13 @@
+{
+  "name": "painel-vitafit",
+  "private": true,
+  "type": "module",
+  "description": "Painel local para editar e publicar o site da Vitafit. Não precisa de npm install.",
+  "engines": {
+    "node": ">=18.17"
+  },
+  "scripts": {
+    "painel": "node servidor.js",
+    "gerar": "node servidor.js --gerar"
+  }
+}
